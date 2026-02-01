@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+}
+
+header {
+    background-color: #f8f2f2;
+}
+
+nav {
+    background-color: #be2e2e;
+}
+
+main {
+    background-color: #ffffff;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #000000;
+    color: white;
+}
+
+li {
+    display: inline-block;
+    width: 150px;
+    color: white; /* Le puse blanco para que se vea sobre el fondo oscuro del nav */
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    color: darkblue;
+}
